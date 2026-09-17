@@ -1,4 +1,4 @@
-# wecu-cz
-CU Agency — English site (wecu.cz)
+# wecu.cz
 
-Static one-page site deployed via Cloudflare Pages from `main`.
+Doména wecu.cz jen přesměrovává (301) na anglickou verzi webu Kreativně labilní: https://kreativnelab.cz/en/
+Obsah webu žije v repu ledinskyjan/kreativnelab-cz.
